@@ -1,20 +1,75 @@
-:root{
-  --bg:#fafafa; --text:#111; --accent:#0b76ef
+:root {
+  color-scheme: light;
+  --bg: #f4f1ea;
+  --text: #151515;
+  --muted: #5b5b5b;
+  --accent: #1f5eff;
 }
-*{box-sizing:border-box}
-body{font-family:Inter, system-ui, Arial, sans-serif;margin:0;background:var(--bg);color:var(--text)}
-.header{padding:1rem 2rem;background:#fff;border-bottom:1px solid #eee}
-.main{display:flex;gap:1rem;padding:1rem 2rem}
-.products{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;flex:1}
-.card{background:#fff;border:1px solid #eee;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
-.media{height:140px;display:flex;align-items:center;justify-content:center}
-.media img{max-width:100%;max-height:100%}
-.card-body{padding:0.75rem}
-.card-body h3{margin:0 0 .5rem 0;font-size:1rem}
-.price{color:var(--accent);margin:0 0 .5rem 0}
-.card-body button{background:var(--accent);color:#fff;border:none;padding:.5rem 0.75rem;border-radius:6px;cursor:pointer}
-.cart{width:320px;background:#fff;border:1px solid #eee;padding:1rem;border-radius:8px}
-.cart h2{margin:0 0 0.5rem 0}
-.cart-item{display:flex;justify-content:space-between;padding:.25rem 0;border-bottom:1px dashed #eee}
-.total{margin-top:1rem;font-weight:600}
-.empty{color:#666}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: radial-gradient(circle at top, #fff8ec 0, var(--bg) 45%, #ece7df 100%);
+  color: var(--text);
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.hero {
+  width: min(560px, 100%);
+  padding: 40px;
+  border: 1px solid rgba(21, 21, 21, 0.08);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 80px rgba(21, 21, 21, 0.12);
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  line-height: 0.95;
+}
+
+.subtitle {
+  margin: 18px 0 0;
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.hero button {
+  margin-top: 28px;
+  padding: 0.9rem 1.3rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+}
