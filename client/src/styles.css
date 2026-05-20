@@ -111,3 +111,12 @@ button {
   margin-top: 20px;
   background: #1a1a1a;
 }
+
+.modal input {
+  font: inherit;
+}
+
+.payload.unsafe {
+  background: #fff6f6;
+  border: 1px solid rgba(255, 0, 0, 0.06);
+}
